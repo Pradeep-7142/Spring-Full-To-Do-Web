@@ -1,4 +1,10 @@
+### Project
 HELP.md
+
+### Sensitive config — never commit credentials
+src/main/resources/application.properties
+
+### Build output
 target/
 !.mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
@@ -14,6 +20,11 @@ logs/
 ### OS files
 .DS_Store
 Thumbs.db
+
+### Swap / temp files
+*.swp
+*.swo
+*~
 
 ### IntelliJ IDEA
 .idea/
